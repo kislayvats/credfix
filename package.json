@@ -1,0 +1,14 @@
+{
+  "name": "usage-billing-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "demo": "ts-node src/driver.ts",
+    "test": "ts-node src/tests.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
